@@ -109,14 +109,11 @@ function RegistrationForm() {
 
       /* Email */
 
-      if (!formData.email.trim()) {
-        newErrors.email = "Email is required.";
-      } else if (
-        !/^[^\s@]+@[^\s@]+\.(edu|ac\.lk)$/.test(formData.email)
-      ) {
-        newErrors.email =
-          "Email must belong to a university domain.";
-      }
+     if (!formData.email.trim()) {
+  newErrors.email = "Email is required.";
+} else if (!/^[^\s@]+@gmail\.com$/.test(formData.email)) {
+  newErrors.email = "Only Gmail addresses are allowed.";
+}
 
       /* Password */
 
