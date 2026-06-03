@@ -150,7 +150,7 @@ function RegistrationForm() {
       ) {
 
         newErrors.contactNumber =
-          "Contact number must contain exactly 10 digits.";
+          "Contact number must contain exactly 10 digits..";
 
       }
 
